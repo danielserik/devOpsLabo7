@@ -1,0 +1,13 @@
+{
+    "name": "DevOps Labo 7 Container",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "Prisma.prisma"
+            ]
+        }
+    },
+    "dockerComposeFile":"docker-compose.yml",
+    "service":"app",
+    "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}"
+}
